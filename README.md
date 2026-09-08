@@ -7,9 +7,9 @@ We ❤️ SKOGSDUVAS
 HOW TO UPDATE SKIN PACK:
 
 Windows:
-Go to (use Windows Key + R) L%localappdata%\Packages\Microsoft.MinecraftEducationEdition_8wekyb3d8bbwe\LocalState\games\com.mojang\skin_packs and delete SKOGSDUVAS!
+Press Windows Key + R, paste in L%localappdata%\Packages\Microsoft.MinecraftEducationEdition_8wekyb3d8bbwe\LocalState\games\com.mojang\skin_packs, press enter and delete SKOGSDUVAS!
 Install new one. When downloaded, open with Minecraft Education
 
 MacOS:
-Open Finder, press Cmd + Shift + G) ~/Library/Application Support/minecraftpe/games/com.mojang/skin_packs and delete SKOGSDUVAS!
+Open Finder, press Cmd + Shift + G, paste in ~/Library/Application Support/minecraftpe/games/com.mojang/skin_packs, press enter and delete SKOGSDUVAS!
 Install new one. When downloaded, open with Minecraft Education
